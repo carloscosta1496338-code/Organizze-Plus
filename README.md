@@ -33,20 +33,20 @@ Para executar o projeto localmente, é necessário possuir os seguintes recursos
 
 ### Configuração do ambiente
 
-* 1.Baixe o projeto ou realize o clone do repositório.
-* 2.Abra o diretório do projeto no Visual Studio Code.
-* 3.Inicie o terminal integrado.
-* 4.Execute o comando abaixo para instalar as dependências:
+1. Baixe o projeto ou realize o clone do repositório.
+2. Abra o diretório do projeto no Visual Studio Code.
+3. Inicie o terminal integrado.
+4. Execute o comando abaixo para instalar as dependências:
       
-      npm install
+            npm install
 
-* 5.Após a instalação, inicialize a aplicação com:
+5. Após a instalação, inicialize a aplicação com:
 
-      npm start
+            npm start
 
-* 6.Com o servidor em execução, abra o navegador e acesse:
+6. Com o servidor em execução, abra o navegador e acesse:
    
-      http://localhost:3000
+            http://localhost:3000
 
 # Documentação
 
