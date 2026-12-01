@@ -31,7 +31,7 @@ Para executar o projeto localmente, é necessário possuir os seguintes recursos
 * Node.js 18 ou versão superior;
 * NPM (gerenciador de pacotes do Node.js).
 
-###Configuração do ambiente
+### Configuração do ambiente
 
 * 1.Baixe o projeto ou realize o clone do repositório.
 * 2.Abra o diretório do projeto no Visual Studio Code.
