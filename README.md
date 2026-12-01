@@ -51,7 +51,7 @@ Para executar o projeto localmente, é necessário possuir os seguintes recursos
 # Documentação
 
 <ol>
-<li><a href="docs/1-Contexto.md"> Documentação de Contexto</a></li>
+<li><a href="1-Contexto.md"> Documentação de Contexto</a></li>
 <li><a href="docs/2-Especificação.md"> Especificação do Projeto</a></li>
 <li><a href="docs/3-Modelagem-Processos-Negócio.md"> Modelagem dos Processos de Negocio</a></li>
 <li><a href="docs/4-Projeto-Solucao.md"> Projeto da solução</a></li>
