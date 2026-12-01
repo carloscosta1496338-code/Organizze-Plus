@@ -1,27 +1,52 @@
-# TÍTULO DO PROJETO
+# Organize Plus
 
-`CURSO`
+`Análise e Desenvolvimento de Sistemas e Sistemas de Informação`
 
-`DISCIPLINA`
+`Trabalho Interdisciplinar – Aplicações para Processos de Negócios`
 
-`SEMESTRE`
+`2º semestre`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O Organizze Plus surgiu como uma proposta de solução digital voltada à organização e ao acompanhamento das finanças pessoais. Desenvolvido como uma aplicação web, o sistema busca tornar o gerenciamento financeiro mais acessível, permitindo que o usuário tenha maior clareza sobre suas movimentações e controle sobre seus recursos.
+
+Por meio da plataforma, é possível registrar entradas e saídas de dinheiro, estruturar lançamentos por categorias, monitorar o saldo disponível e visualizar informações consolidadas em relatórios. Dessa forma, o Organizze Plus reúne recursos que auxiliam na compreensão da situação financeira e contribuem para uma organização mais eficiente do orçamento.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Camila Victória de Barros
+* Carlos Gabriel Silva Costa
+* Hugo Ferreira Silva
+* Izadora Helena Pedrosa Soares Pereira
+* Maria Luiza Martins dos Santos
 
 ## Orientador
 
-* Nome completo do professor 1
+* Gleisson Albergaria Amaral
 
 ## Instruções de utilização
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+### Pré-requisitos
+
+Para executar o projeto localmente, é necessário possuir os seguintes recursos instalados:
+
+* Node.js 18 ou versão superior;
+* NPM (gerenciador de pacotes do Node.js).
+
+###Configuração do ambiente
+
+* 1.Baixe o projeto ou realize o clone do repositório.
+* 2.Abra o diretório do projeto no Visual Studio Code.
+* 3.Inicie o terminal integrado.
+* 4.Execute o comando abaixo para instalar as dependências:
+      
+      npm install
+
+* 5.Após a instalação, inicialize a aplicação com:
+
+      npm start
+
+* 6.Com o servidor em execução, abra o navegador e acesse:
+   
+      http://localhost:3000
 
 # Documentação
 
