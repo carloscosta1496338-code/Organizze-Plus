@@ -63,10 +63,11 @@ A equipe também participou da definição da proposta e da preparação da apre
 
 **Carlos Gabriel Silva Costa**
 
-- Participação na escolha do tema do projeto.
-- Apresentação de um modelo inicial de site desenvolvido anteriormente, que foi analisado pela equipe, mas não aproveitado por não atender aos requisitos da atividade.
-- Participação no desenvolvimento do site.
-- Participação na apresentação realizada em sala de aula.
+-Participação na escolha do tema do projeto.
+-Contribuição para a definição do escopo inicial da aplicação.
+-Desenvolvimento e apresentação de um protótipo funcional de gestão financeira, incluindo painel, gerenciamento de receitas e despesas e relatórios.
+-Elaboração da modelagem inicial do banco de dados MySQL e desenvolvimento de uma API inicial em ASP.NET Core.
+-Participação no desenvolvimento da proposta e na apresentação realizada em sala de aula.
 
 **Hugo Ferreira Silva**
 
